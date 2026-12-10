@@ -25,4 +25,4 @@ Micrographs obtained in secondary-electron (SE) mode using two different FE-SEM 
 + specimen: well-dispersed aq. silica nanoparticles (NPs) deposited via drop-casting onto a copper (Cu) grid. <br>
 <img src='https://ik.imagekit.io/352ohmjpx/Nano/SEM/Ludox/ludox_zeiss_20261127.png' alt='silica_zeiss_sem_image_1' width='35%' /> &nbsp; <img src='https://ik.imagekit.io/352ohmjpx/Nano/SEM/pG5_S2_PC6(57.80)_1.png' alt='silica_jeol_sem_image_1' width='32%' />
 <br>
-<img src='https://ik.imagekit.io/352ohmjpx/Nano/SEM/pG5_S2_PC6(57.80)_1.png' width='35%'>
+<img src='https://tinyurl.com/yz42p2am' width='35%'>
