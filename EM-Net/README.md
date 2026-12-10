@@ -30,4 +30,4 @@ reproducible analysis from laboratory to industrial scale.
 Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: <br>
 specimen: aqueous silica dispersion <br>
 <img src='https://tinyurl.com/5n8pt39f' alt='silica_zeiss_sem_image_1' width='40%' /> &nbsp;&nbsp;
-<img src='https://tinyurl.com/4h2wdd6k' alt='silica_jeol_sem_image_1' width='35%' height='80%' />
+<img src='https://tinyurl.com/4h2wdd6k' alt='silica_jeol_sem_image_1' width='38%' height='80%' />
