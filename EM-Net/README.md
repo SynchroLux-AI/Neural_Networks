@@ -22,6 +22,6 @@ By unifying data across modalities, this work aims to turn isolated grayscale mi
 <!--img src='./emnet_classification.png' border='0' alt='emnet classification' width='80%' /-->
 <img src='./emnet_tf_regression_plot_model.png' alt='emnet classification' width='20%' /> &nbsp; &nbsp; &nbsp; <img src='./emnet_tf_classification_plot_model.png' alt='emnet classification' width='20%' />
 
-Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: <br>
-+ specimen: aqueous silica nanoparticle (NP) dispersion deposited via drop-casting onto a copper (Cu) grid. <br>
+Micrographs obtained in secondary-electron (SE) mode using two different FE-SEM instruments. <br>
++ specimen: well-dispersed aq. silica nanoparticles (NPs) deposited via drop-casting onto a copper (Cu) grid. <br>
 <img src='https://tinyurl.com/5n8pt39f' alt='silica_zeiss_sem_image_1' width='35%' /> &nbsp; <img src='https://tinyurl.com/4h2wdd6k' alt='silica_jeol_sem_image_1' width='32%' />
