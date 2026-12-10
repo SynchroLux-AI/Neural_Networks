@@ -26,8 +26,8 @@ reproducible analysis from laboratory to industrial scale.
 <img src='./emnet_tf_regression_plot_model.png' border='0' alt='emnet classification' scale='60%' />
 
 <b> EMNet Classification Plot Model </b><br>
-<img src='./emnet_tf_classification_plot_model.png' border='0' alt='emnet classification' scale='60%' />
+<img src='./emnet_tf_classification_plot_model.png' border='0' alt='emnet classification' scale='20%' />
 
 Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: \\
 specimen: aqueous silica dispersion\\
-<img src='https://tinyurl.com/5n8pt39f' border='0' alt='emnet classification' scale='30%' />
+<img src='https://tinyurl.com/5n8pt39f' border='0' alt='emnet classification' scale='10%' />
