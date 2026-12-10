@@ -28,6 +28,6 @@ Micrographs obtained in secondary-electron (SE) mode using two different FE-SEM 
 
 <br><br>
 <a href="https://box.com">
-  <img src="./assets/pG5_S2_PC6(57.80)_1.png" alt="Image Thumbnail" width="300">
+  <img src="blob:https://app.box.com/3165195f-8779-42e7-8f9a-4691ace2fb76" alt="Image Thumbnail" width="300">
 </a>
 
