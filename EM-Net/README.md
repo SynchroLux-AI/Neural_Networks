@@ -19,12 +19,9 @@ By unifying data across modalities, this work aims to turn isolated grayscale mi
 
 <h2> $\square$ $\textbf{Collaborating Institutions}$: Seoul National University and SynchroLux </h2><br>
 
-<b> EMNet Regression Plot Model </b><br>
+<b> EM-Net's Regression Plot Model and Classification Plot Model </b><br>
 <!--img src='./emnet_classification.png' border='0' alt='emnet classification' width='80%' /-->
-<img src='./emnet_tf_regression_plot_model.png' alt='emnet classification' width='20%' />
-
-<b> EMNet Classification Plot Model </b><br>
-<img src='./emnet_tf_classification_plot_model.png' alt='emnet classification' width='20%' />
+<img src='./emnet_tf_regression_plot_model.png' alt='emnet classification' width='20%' /> &nbsp; <img src='./emnet_tf_classification_plot_model.png' alt='emnet classification' width='20%' />
 
 Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: <br>
 + specimen: aqueous silica nanoparticle (NP) dispersion deposited via drop-casting onto a copper (Cu) grid. <br>
