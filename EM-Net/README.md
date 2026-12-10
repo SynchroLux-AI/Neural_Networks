@@ -3,7 +3,6 @@
   $\color{yellow}{\text{as the electron microscopy imaging and analysis evolve.}}$</h1><br><br>
 <h1>$\color{lightyellow}{\text{A Unified, Deep-Learning Pipeline for Cross-Modality}}$</h1>
 <h1>$\color{lightyellow}{\text{Electron-Microscopy Metrology of Nanoparticles}}$ </h1>
-<h2> $\square$ Period: July 2026 ~ </h2>
 
 Electron microscopy is central to materials and soft-matter research, yet extracting quantitative, comparable information across instruments and imaging modalities remains a persistent bottleneck. SEM, TEM, S/TEM, and tomography each encode structure differently---different contrast mechanisms, resolutions, noise statistics, and detector responses---so measurements are rarely transferable between them. This fragmentation limits the scientific value of the vast, hard-won micrograph collections already available, and forces repeated, costly acquisition.
 
@@ -29,6 +28,6 @@ reproducible analysis from laboratory to industrial scale.
 <img src='./emnet_tf_classification_plot_model.png' alt='emnet classification' width='20%' />
 
 Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: <br>
-specimen: aqueous silica dispersion<br>
+specimen: aqueous silica dispersion <br>
 <img src='https://tinyurl.com/5n8pt39f' alt='silica_zeiss_sem_image_1' width='40%' /> &nbsp;&nbsp;
-<img src='https://tinyurl.com/4h2wdd6k' alt='silica_jeol_sem_image_1' width='40%' height='80%' />
+<img src='https://tinyurl.com/4h2wdd6k' alt='silica_jeol_sem_image_1' width='35%' height='80%' />
