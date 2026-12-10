@@ -23,4 +23,4 @@ By unifying data across modalities, this work aims to turn isolated grayscale mi
 
 Micrographs obtained in secondary-electron (SE) mode using two different FE-SEM instruments. <br>
 + specimen: well-dispersed aq. silica nanoparticles (NPs) deposited via drop-casting onto a copper (Cu) grid. <br>
-<img src='https://tinyurl.com/ypaha89u' alt='silica_zeiss_sem_image_1' width='35%' />  &nbsp; &nbsp; <img src='https://tinyurl.com/yz42p2am' alt='silica_jeol_sem_image_1' width='32%' />
+<img src='https://tinyurl.com/ypaha89u' alt='silica_zeiss_sem_image_1' width='34%' />  &nbsp; &nbsp; <img src='https://tinyurl.com/yz42p2am' alt='silica_jeol_sem_image_1' width='32%' />
