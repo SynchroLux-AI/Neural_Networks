@@ -5,14 +5,10 @@
 <h1>$\color{lightyellow}{\text{Electron-Microscopy Metrology of Nanoparticles}}$ </h1>
 <h2> $\square$ Period: July 2026 ~ </h2>
 
-Electron microscopy is central to materials and soft-matter research, yet extracting quantitative, comparable information across instruments and imaging modalities remains a persistent bottleneck. 
-SEM, TEM, STEM, and tomography each encode structure differently---different contrast mechanisms, resolutions, noise statistics, and detector responses---so measurements are rarely transferable between them.
-This fragmentation limits the scientific value of the vast, hard-won micrograph collections already available, and forces repeated, costly acquisition.
+Electron microscopy is central to materials and soft-matter research, yet extracting quantitative, comparable information across instruments and imaging modalities remains a persistent bottleneck. SEM, TEM, S/TEM, and tomography each encode structure differently---different contrast mechanisms, resolutions, noise statistics, and detector responses---so measurements are rarely transferable between them. This fragmentation limits the scientific value of the vast, hard-won micrograph collections already available, and forces repeated, costly acquisition.
 
-This project develops a unified, deep-learning pipeline that operates directly on raw micrographs and bridges these modalities. 
-Rather than training separate models per instrument, we learn shared representations of microstructure that transfer across imaging conditions, enabling consistent metrology---segmentation, 
-particle and pore statistics, and structure-property prediction---from heterogeneous data. The pipeline combines lightweight, EM-aware convolutional encoders with cross-modality alignment, 
-self-supervised pretraining, and uncertainty-aware heads, so that scarce labelled data and differing acquisition settings are handled explicitly.
+This project develops a unified, deep-learning pipeline that operates directly on raw micrographs and bridges these modalities. Rather than training separate models per instrument, we learn shared representations of microstructure that transfer across imaging conditions, enabling consistent metrology---segmentation, 
+particle and pore statistics, and structure-property prediction---from heterogeneous data. The pipeline combines lightweight, EM-aware convolutional encoders with cross-modality alignment, self-supervised pretraining, and uncertainty-aware heads, so that scarce labelled data and differing acquisition settings are handled explicitly.
 
 Our goals are threefold: 
 (i) build modality-agnostic backbones that generalise with minimal retraining; 
@@ -27,8 +23,11 @@ reproducible analysis from laboratory to industrial scale.
 
 <b> EMNet Regression Plot Model </b><br>
 <!--img src='./emnet_classification.png' border='0' alt='emnet classification' width='80%' /-->
-
 <img src='./emnet_tf_regression_plot_model.png' border='0' alt='emnet classification' scale='60%' />
 
 <b> EMNet Classification Plot Model </b><br>
 <img src='./emnet_tf_classification_plot_model.png' border='0' alt='emnet classification' scale='60%' />
+
+Micrographs via a secondary-electron (SE) image mode of an FE-SEM instrument: \\
+specimen: aqueous silica dispersion\\
+<img src='https://tinyurl.com/5n8pt39f' border='0' alt='emnet classification' scale='60%' />
